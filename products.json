@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "nombre": "Collar Luna",
+    "precio": "$45.000",
+    "imagen": "assets/img/collares-artesanales.jpeg",
+    "mensaje": "Hola, me interesa el Collar Luna"
+  },
+  {
+    "id": 2,
+    "nombre": "Collar Sol",
+    "precio": "$40.000",
+    "imagen": "assets/img/5.webp",
+    "mensaje": "Hola, me interesa el Collar Sol"
+  },
+  {
+    "id": 3,
+    "nombre": "Collar Estrella",
+    "precio": "$42.000",
+    "imagen": "assets/img/2.jpg",
+    "mensaje": "Hola, me interesa el Collar Estrella"
+  },
+  {
+    "id": 1,
+    "nombre": "Collar Luna",
+    "precio": "$45.000",
+    "imagen": "assets/img/3.jpg",
+    "mensaje": "Hola, me interesa el Collar Luna"
+  },
+  {
+    "id": 2,
+    "nombre": "Collar Sola",
+    "precio": "$40.000",
+    "imagen": "assets/img/4.png",
+    "mensaje": "Hola, me interesa el Collar Sol"
+  },
+  {
+    "id": 3,
+    "nombre": "Collar Estrella",
+    "precio": "$42.000",
+    "imagen": "assets/img/6.jpg",
+    "mensaje": "Hola, me interesa el Collar Estrella"
+  }
+  
+]
