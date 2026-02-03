@@ -44,23 +44,41 @@ function activarLightbox() {
   const images = document.querySelectorAll('.producto-img');
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
+  const closeButton = document.querySelector('.lightbox-close');
+  let lastFocusedElement = null;
 
-  images.forEach(img => {
-    img.addEventListener('click', () => {
-      lightboxImg.src = img.src;
-      lightbox.style.display = 'flex';
-    });
-  });
+  const openLightbox = (img) => {
+    lastFocusedElement = document.activeElement;
+    lightboxImg.src = img.src;
+    lightbox.style.display = 'flex';
+    lightbox.setAttribute('aria-hidden', 'false');
+    closeButton.focus();
+  };
 
-  lightbox.addEventListener('click', () => {
+  const closeLightbox = () => {
     lightbox.style.display = 'none';
     lightboxImg.src = '';
+    lightbox.setAttribute('aria-hidden', 'true');
+    if (lastFocusedElement) {
+      lastFocusedElement.focus();
+    }
+  };
+
+  images.forEach(img => {
+    img.addEventListener('click', () => openLightbox(img));
+  });
+
+  closeButton.addEventListener('click', closeLightbox);
+
+  lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox) {
+      closeLightbox();
+    }
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      lightbox.style.display = 'none';
-      lightboxImg.src = '';
+    if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+      closeLightbox();
     }
   });
 }
