@@ -1,38 +1,38 @@
 [
   {
     "id": 1,
-    "nombre": "Collar Luna",
-    "precio": "$45.000",
-    "imagen": "assets/img/collares-artesanales.jpeg",
-    "mensaje": "Hola, me interesa el Collar Luna"
+    "nombre": "Topos Girasol",
+    "precio": "$20.000",
+    "imagen": "assets/img/girasol.jpg",
+    "mensaje": "Hola, me interesan los topos Girasol"
   },
   {
     "id": 2,
-    "nombre": "Collar Sol",
-    "precio": "$40.000",
-    "imagen": "assets/img/5.webp",
-    "mensaje": "Hola, me interesa el Collar Sol"
+    "nombre": "Aretes mariposa en miyuki",
+    "precio": "$45.000",
+    "imagen": "assets/img/mariposa.jpg",
+    "mensaje": "Hola, me interesan los aretes mariposa"
   },
   {
     "id": 3,
-    "nombre": "Collar Estrella",
-    "precio": "$42.000",
-    "imagen": "assets/img/2.jpg",
-    "mensaje": "Hola, me interesa el Collar Estrella"
+    "nombre": "Collar sombrero vueltiao",
+    "precio": "$170.000",
+    "imagen": "assets/img/collar sombrero.jpg",
+    "mensaje": "Hola, me interesa el Collar sombrero vueltiao"
   },
   {
     "id": 1,
-    "nombre": "Collar Luna",
-    "precio": "$45.000",
-    "imagen": "assets/img/3.jpg",
-    "mensaje": "Hola, me interesa el Collar Luna"
+    "nombre": "Cadena virgen",
+    "precio": "$28.000",
+    "imagen": "assets/img/cadena virgen.jpg",
+    "mensaje": "Hola, me interesa la cadena de la virgen  "
   },
   {
     "id": 2,
-    "nombre": "Collar Sola",
-    "precio": "$40.000",
-    "imagen": "assets/img/4.png",
-    "mensaje": "Hola, me interesa el Collar Sol"
+    "nombre": "Aritos Colombia",
+    "precio": "$$$",
+    "imagen": "assets/img/aritos colombia.jpg",
+    "mensaje": "Hola, me interesan los aritos de colombia"
   },
   {
     "id": 3,
