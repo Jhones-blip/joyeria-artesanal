@@ -1,5 +1,5 @@
 const grid = document.getElementById('product-grid');
-const whatsappNumber = '573106733072';
+const whatsappNumber = '573017192398';
 
 // cargar productos
 fetch('products.json')
